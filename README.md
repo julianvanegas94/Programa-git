@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Gestión de Citas Médicas (SGCM)
 
 Versión funcional para la evidencia de codificación SENA.
@@ -62,3 +63,6 @@ git push origin desarrollo-sgcm
 
 ## Importante
 No subir contraseñas reales de producción al repositorio. Para un proyecto académico local se usa la configuración de desarrollo indicada arriba.
+=======
+# Programa-git
+>>>>>>> fd577badb001bfbbb2c30faff198b9607c987792

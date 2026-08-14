@@ -1,8 +1,6 @@
 <<<<<<< HEAD
 # Sistema de Gestión de Citas Médicas (SGCM)
 
-Versión funcional para la evidencia de codificación SENA.
-
 Repositorio:
 https://github.com/julianvanegas94/Programa-git.git
 
@@ -62,7 +60,7 @@ git commit -m "SGCM funcional con MySQL, CRUD de citas, Servlets y JSP"
 git push origin desarrollo-sgcm
 
 ## Importante
-No subir contraseñas reales de producción al repositorio. Para un proyecto académico local se usa la configuración de desarrollo indicada arriba.
+No subir contraseñas reales de producción al repositorio.
 =======
 # Programa-git
 >>>>>>> fd577badb001bfbbb2c30faff198b9607c987792

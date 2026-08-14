@@ -1,0 +1,2 @@
+Repositorio GitHub del proyecto SGCM:
+https://github.com/julianvanegas94/Programa-git.git

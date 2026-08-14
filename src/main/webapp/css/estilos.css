@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0;color:#222}
+header{background:#1f4e79;color:white;padding:25px;text-align:center}
+.contenedor,.formulario{max-width:800px;margin:40px auto;background:white;padding:30px;border-radius:10px;box-shadow:0 2px 10px #ccc}
+.menu{display:grid;gap:12px}.boton,button{background:#1f4e79;color:white;padding:12px;border:0;border-radius:6px;text-decoration:none;text-align:center;cursor:pointer}
+form{display:grid;gap:10px}input,select{padding:10px;border:1px solid #bbb;border-radius:5px}.mensaje{padding:10px;background:#e8f5e9;border-radius:5px}
+table{width:100%;border-collapse:collapse;margin:20px 0}th,td{border:1px solid #ccc;padding:10px;text-align:left}th{background:#eef3f8}a{margin-top:15px;display:inline-block}
